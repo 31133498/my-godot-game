@@ -1,0 +1,11 @@
+# Godot-specific ignore rules
+.godot/
+export_presets.cfg
+*.import
+*/.mono/
+*.csproj
+*.sln
+.mono/
+# If you're using Godot 3.x, you might also need:
+# res://.import/
+# .import/
